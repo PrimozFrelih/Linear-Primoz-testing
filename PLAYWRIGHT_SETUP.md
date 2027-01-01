@@ -64,6 +64,9 @@ The GitHub Actions workflow runs automatically on:
 - every push to `main`
 
 That means the tests run automatically when a PR is opened, updated, or synchronized.
+CI reports results in GitHub annotations and logs. It does not create HTML
+reports, record retry traces or upload artifacts, even on failure. Run
+`npm run test:e2e` locally to generate an HTML report.
 
 ## How to add the workflow
 
